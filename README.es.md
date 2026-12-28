@@ -1,7 +1,7 @@
 <p align="center"><img src="icono.svg" width="84" alt=""></p>
 <h1 align="center">Primer Cielo</h1>
 <p align="center">Editor gratuito de carteles con el cielo real de una fecha, una hora y un lugar.</p>
-<p align="center"><a href="README.md">Read this in English</a></p>
+<p align="center"><a href="https://enso12.github.io/first-sky/"><b>Abrir el editor</b></a> · <a href="README.md">Read this in English</a></p>
 
 ![Diez carteles hechos con el editor](docs/es/portada.jpg)
 
@@ -10,6 +10,10 @@ Escribes cuándo y dónde, y el programa calcula qué estrellas y planetas habí
 Corre completo en tu navegador. No pide cuenta, no usa servidor, y tus fechas y fotos no salen de tu aparato.
 
 ## Cómo usarlo
+
+Abre **<https://enso12.github.io/first-sky/>** en tu celular o en tu computadora. No hay que instalar nada.
+
+### Correrlo en tu computadora
 
 Necesitas [Node](https://nodejs.org) 18 o más nuevo, o Python 3. No se instala nada más.
 

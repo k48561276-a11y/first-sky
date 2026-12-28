@@ -1,7 +1,7 @@
 <p align="center"><img src="icono.svg" width="84" alt=""></p>
 <h1 align="center">First Sky</h1>
 <p align="center">A free star map poster editor with the real night sky of any date, time and place.</p>
-<p align="center"><a href="README.es.md">Leer en español</a></p>
+<p align="center"><a href="https://enso12.github.io/first-sky/"><b>Open the editor</b></a> · <a href="README.es.md">Leer en español</a></p>
 
 ![Ten posters made with the editor](docs/en/portada.jpg)
 
@@ -10,6 +10,10 @@ You enter when and where, and the program works out which stars and planets were
 It runs entirely in your browser. There is no account and no server, and your dates and photos never leave your device.
 
 ## How to use it
+
+Open **<https://enso12.github.io/first-sky/>** on a phone or a computer. There is nothing to install.
+
+### Run it on your computer
 
 You need [Node](https://nodejs.org) 18 or newer, or Python 3. Nothing else gets installed.
 
