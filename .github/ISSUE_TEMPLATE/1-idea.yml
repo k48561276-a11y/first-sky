@@ -1,0 +1,25 @@
+name: Suggest an idea
+description: A feature, a sheet size, a language or anything else you miss. Propón una idea.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or Spanish. / Puedes escribir en español.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to be able to do?
+      description: Tell us what you were trying to make and what got in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Do you have an example?
+      description: A sketch, a photo or a link. You can drag images here.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Would you like to work on it?
+      options:
+        - label: Yes, with some guidance

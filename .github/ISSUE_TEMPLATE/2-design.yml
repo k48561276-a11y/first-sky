@@ -1,0 +1,36 @@
+name: Share a design
+description: Propose a design you made in the editor for the gallery. Comparte un diseño.
+labels: [design]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You can write in English or Spanish. / Puedes escribir en español.
+
+        The code below also carries the date, the place and the texts on your poster, and anyone can read this page. **Use made-up ones before you copy it.**
+  - type: input
+    id: name
+    attributes:
+      label: What would you call it?
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: The design code
+      description: In the editor, go to Save and press "Copy code". It starts with PC2.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: picture
+    attributes:
+      label: A picture of it
+      description: A screenshot is enough. You can drag it here.
+  - type: checkboxes
+    id: license
+    attributes:
+      label: Permission
+      options:
+        - label: I made this design, and it can be part of First Sky under the MIT license.
+          required: true

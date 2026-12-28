@@ -10,6 +10,7 @@
   },
   "scripts": {
     "start": "node herramientas/servidor.js",
-    "test": "node --test"
+    "test": "node --test",
+    "design": "node herramientas/diseno.js"
   }
 }

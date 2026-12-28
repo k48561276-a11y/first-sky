@@ -1,0 +1,36 @@
+name: The sky looks wrong
+description: A star, a planet, the Moon or a time that doesn't match. El cielo está mal.
+labels: [bug, accuracy]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or Spanish. / Puedes escribir en español.
+  - type: input
+    id: when
+    attributes:
+      label: Date and local time
+      placeholder: April 25, 2004, 9:00 PM
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Place
+      description: The city as the editor shows it, or the coordinates.
+      placeholder: Ciudad de México, Mexico
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Say which object it is, where First Sky puts it and where it should be.
+    validations:
+      required: true
+  - type: textarea
+    id: compared
+    attributes:
+      label: What did you compare it with?
+      description: Stellarium, JPL Horizons, an almanac or your own photo of that night.
+    validations:
+      required: true

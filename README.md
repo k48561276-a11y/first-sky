@@ -1,7 +1,7 @@
 <p align="center"><img src="icono.svg" width="84" alt=""></p>
 <h1 align="center">First Sky</h1>
 <p align="center">A free star map poster editor with the real night sky of any date, time and place.</p>
-<p align="center"><a href="https://enso12.github.io/first-sky/"><b>Open the editor</b></a> · <a href="README.es.md">Leer en español</a></p>
+<p align="center"><a href="https://enso12.github.io/first-sky/"><b>Open the editor</b></a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="README.es.md">Leer en español</a></p>
 
 ![Ten posters made with the editor](docs/en/portada.jpg)
 
@@ -93,13 +93,19 @@ It is plain JavaScript with nothing to install and no build step. The code, comm
 | `letras.js`, `trazos.js`, `adornos.js`, `pared.js` | Text to outlines, shapes, skylines and the wall preview |
 | `idioma.js`, `textos-en.json` | Poster words in six languages and the English interface |
 | `editor.js`, `paneles.js`, `estilo.css`, `index.html` | The interface |
-| `herramientas/` | Local server, data preparation and reference values |
+| `herramientas/` | Local server, design converter, data preparation and reference values |
 
-`npm test` runs 47 tests in under a minute: the sky against the reference values, the layout of all 30 designs on six sheets, the output files and the translations.
+`npm test` runs 48 tests in under a minute: the sky against the reference values, the layout of all 30 designs on six sheets, the output files and the translations. GitHub runs them on every change.
 
 ## Contributing
 
-If you find a mistake, open an issue with the date, time and place you used. New designs go in `disenos.js`, and poster languages go in `idioma.js`. Please run `npm test` before sending a change.
+Anyone can help, with or without code, in English or Spanish.
+
+- [Suggest an idea](https://github.com/enso12/first-sky/issues/new?template=1-idea.yml), or [share a design](https://github.com/enso12/first-sky/issues/new?template=2-design.yml) you made in the editor.
+- [Report a wrong sky or any other problem](https://github.com/enso12/first-sky/issues/new/choose).
+- Pick one of the [tasks to start with](https://github.com/enso12/first-sky/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) or one that [needs more help](https://github.com/enso12/first-sky/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22).
+
+[CONTRIBUTING.md](CONTRIBUTING.md) explains how to add a design, a color scheme or a language, and how to send your change.
 
 ## License
 

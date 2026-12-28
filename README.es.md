@@ -1,7 +1,7 @@
 <p align="center"><img src="icono.svg" width="84" alt=""></p>
 <h1 align="center">Primer Cielo</h1>
 <p align="center">Editor gratuito de carteles con el cielo real de una fecha, una hora y un lugar.</p>
-<p align="center"><a href="https://enso12.github.io/first-sky/"><b>Abrir el editor</b></a> · <a href="README.md">Read this in English</a></p>
+<p align="center"><a href="https://enso12.github.io/first-sky/"><b>Abrir el editor</b></a> · <a href="CONTRIBUTING.es.md">Colaborar</a> · <a href="README.md">Read this in English</a></p>
 
 ![Diez carteles hechos con el editor](docs/es/portada.jpg)
 
@@ -93,13 +93,19 @@ Es JavaScript sin dependencias por instalar y sin compilación. Un cartel es una
 | `letras.js`, `trazos.js`, `adornos.js`, `pared.js` | Textos a trazos, figuras, siluetas y vista en la pared |
 | `idioma.js`, `textos-en.json` | Palabras del cartel en seis idiomas e interfaz en inglés |
 | `editor.js`, `paneles.js`, `estilo.css`, `index.html` | La interfaz |
-| `herramientas/` | Servidor local, preparación de datos y valores de referencia |
+| `herramientas/` | Servidor local, convertidor de diseños, preparación de datos y valores de referencia |
 
-`npm test` corre 47 pruebas en menos de un minuto: el cielo contra las referencias, el acomodo de los 30 diseños en seis hojas, los archivos de salida y las traducciones.
+`npm test` corre 48 pruebas en menos de un minuto: el cielo contra las referencias, el acomodo de los 30 diseños en seis hojas, los archivos de salida y las traducciones. GitHub las corre con cada cambio.
 
 ## Colaborar
 
-Si encuentras un error, abre un issue con la fecha, la hora y el lugar que usaste. Los diseños nuevos van en `disenos.js` y los idiomas del cartel, en `idioma.js`. Corre `npm test` antes de mandar un cambio.
+Cualquiera puede ayudar, con o sin código, en español o en inglés.
+
+- [Propón una idea](https://github.com/enso12/first-sky/issues/new?template=1-idea.yml) o [comparte un diseño](https://github.com/enso12/first-sky/issues/new?template=2-design.yml) que hiciste en el editor.
+- [Avisa si el cielo está mal o si algo falla](https://github.com/enso12/first-sky/issues/new/choose).
+- Elige una de las [tareas para empezar](https://github.com/enso12/first-sky/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) o una de las que [necesitan más ayuda](https://github.com/enso12/first-sky/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22).
+
+[CONTRIBUTING.es.md](CONTRIBUTING.es.md) explica cómo agregar un diseño, una paleta o un idioma, y cómo mandar tu cambio.
 
 ## Licencia
 

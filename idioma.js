@@ -219,17 +219,18 @@
 
   // la estrella cuya luz de aquel día está por llegar, o llegó hace poco
   const LUZ = {
-    es: ['{0}, a {1} años luz. Su luz de ese día llega en {2}', 'llegó en'],
-    en: ['{0}, {1} light-years away. Its light from that day arrives in {2}', 'arrived in'],
-    fr: ['{0}, à {1} années-lumière. Sa lumière de ce jour-là arrive en {2}', 'est arrivée en'],
-    pt: ['{0}, a {1} anos-luz. Sua luz daquele dia chega em {2}', 'chegou em'],
-    it: ['{0}, a {1} anni luce. La sua luce di quel giorno arriva nel {2}', 'è arrivata nel'],
-    de: ['{0}, {1} Lichtjahre entfernt. Ihr Licht von jenem Tag kommt {2} an', 'kam {2} an']
+    // la frase y cómo termina si la luz todavía no llega o si ya llegó
+    es: ['{0}, a {1} años luz. Su luz de ese día {3}', 'llega en {2}', 'llegó en {2}'],
+    en: ['{0}, {1} light-years away. Its light from that day {3}', 'arrives in {2}', 'arrived in {2}'],
+    fr: ['{0}, à {1} années-lumière. Sa lumière de ce jour-là {3}', 'arrive en {2}', 'est arrivée en {2}'],
+    pt: ['{0}, a {1} anos-luz. Sua luz daquele dia {3}', 'chega em {2}', 'chegou em {2}'],
+    it: ['{0}, a {1} anni luce. La sua luce di quel giorno {3}', 'arriva nel {2}', 'è arrivata nel {2}'],
+    de: ['{0}, {1} Lichtjahre entfernt. Ihr Licht von jenem Tag {3}', 'kommt {2} an', 'kam {2} an']
   };
   function luz(idioma, nombre, al, llega) {
-    const [a, b] = LUZ[idioma] || LUZ.es,
-      t = +llega < Date.now() ? a.replace(/(llega en|arrives in|arrive en|chega em|arriva nel|kommt \{2\} an)/, b) : a;
-    return t
+    const [frase, porLlegar, llegada] = LUZ[idioma] || LUZ.es;
+    return frase
+      .replace('{3}', +llega < Date.now() ? llegada : porLlegar)
       .replace('{0}', nombre)
       .replace('{1}', al.toLocaleString(voz(idioma).local, { maximumFractionDigits: 1 }))
       .replace('{2}', llega.getUTCFullYear());
