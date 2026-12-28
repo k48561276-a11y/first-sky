@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>First Sky: star map poster editor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Free star map poster editor with the real night sky of any date, time and place. Editor gratuito de carteles con el cielo real de un momento."
+    />
+    <meta name="theme-color" content="#210D1F" />
+    <link rel="icon" href="icono.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="marca">First Sky</h1>
+      <button class="b i" id="deshacer" aria-label="Undo" title="Undo" disabled>
+        <svg viewBox="0 0 24 24"><path d="M8 5 3 10l5 5M3 10h11a6 6 0 0 1 0 12h-3" /></svg>
+      </button>
+      <button class="b i" id="rehacer" aria-label="Redo" title="Redo" disabled>
+        <svg viewBox="0 0 24 24"><path d="m16 5 5 5-5 5M21 10H10a6 6 0 0 0 0 12h3" /></svg>
+      </button>
+      <button class="b p" id="ir-imprimir">Print</button>
+    </header>
+    <section id="vista" aria-label="Poster preview">
+      <div id="hoja" tabindex="0" aria-label="Poster. Tap a text or a figure to move it, or a star to see its details."></div>
+      <div class="cta">
+        <button class="b i" id="grande" aria-label="View large" title="View large">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="m21 21-5.6-5.6M10.5 8v5M8 10.5h5" />
+          </svg>
+        </button>
+        <button class="b i" id="a-pared" aria-label="See on the wall" title="See on the wall">
+          <svg viewBox="0 0 24 24"><path d="M4 9h16v12H4zM7 9l5-6 5 6M7.5 17.5l3-3.5 2.5 2.5 2-2 1.5 1.5" /></svg>
+        </button>
+        <button class="b i" id="acerca" aria-label="Zoom in" title="Zoom in" hidden>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></svg>
+        </button>
+        <button class="b i" id="aleja" aria-label="Zoom out" title="Zoom out" hidden>
+          <svg viewBox="0 0 24 24"><path d="M5 12h14" /></svg>
+        </button>
+      </div>
+      <div id="barra" hidden>
+        <b id="cual"></b>
+        <button class="b i" data-a="menos" aria-label="Smaller">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14" /></svg>
+        </button>
+        <button class="b i" data-a="mas" aria-label="Larger">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" /></svg>
+        </button>
+        <button class="b i" data-a="centrar" aria-label="Center horizontally">
+          <svg viewBox="0 0 24 24"><path d="M12 3v18M6 8h12M8 16h8" /></svg>
+        </button>
+        <button class="b i" data-a="volver" aria-label="Back to its place">
+          <svg viewBox="0 0 24 24"><path d="M4 5v5h5M4.6 10A8 8 0 1 1 4 14" /></svg>
+        </button>
+        <button class="b i" data-a="ocultar" aria-label="Hide">
+          <svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6ZM4 4l16 16" /></svg>
+        </button>
+      </div>
+      <div id="dato" hidden></div>
+      <div id="otra" hidden></div>
+      <div id="carga"><span id="carga-t">Loading 8,875 stars</span><progress id="carga-p" max="1" value="0"></progress></div>
+    </section>
+    <nav role="tablist" aria-label="What do you want to change" id="tabs"></nav>
+    <main id="panel"></main>
+    <div id="aviso" role="status" aria-live="polite" hidden></div>
+
+    <script src="lib/astronomy.browser.min.js"></script>
+    <script src="lib/opentype.min.js"></script>
+    <script src="lib/qrcode.js"></script>
+    <script src="cielo.js"></script>
+    <script src="trazos.js"></script>
+    <script src="letras.js"></script>
+    <script src="idioma.js"></script>
+    <script src="adornos.js"></script>
+    <script src="mapa.js"></script>
+    <script src="piezas.js"></script>
+    <script src="cartel.js"></script>
+    <script src="salida.js"></script>
+    <script src="disenos.js"></script>
+    <script src="carta.js"></script>
+    <script src="pared.js"></script>
+    <script src="paneles.js"></script>
+    <script src="editor.js"></script>
+  </body>
+</html>

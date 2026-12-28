@@ -1,0 +1,15 @@
+{
+  "name": "first-sky",
+  "version": "1.0.0",
+  "description": "Free star map poster editor with the real night sky of any date, time and place",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:enso12/first-sky",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node herramientas/servidor.js",
+    "test": "node --test"
+  }
+}

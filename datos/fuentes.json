@@ -1,0 +1,86 @@
+{
+ "estrellas.csv": {
+  "que": "Posicion ICRS (epoca J1991.25), movimiento propio, magnitud V, color B-V, paralaje y designacion de las estrellas con V<=6.5",
+  "fuente": "ESA 1997, The Hipparcos and Tycho Catalogues (ESA SP-1200), copia de NASA HEASARC: tabla hipparcos",
+  "licencia": "CC BY-NC 3.0 IGO. Credit: ESA",
+  "url": "https://www.cosmos.esa.int/web/hipparcos/catalogues",
+  "descargado": "2026-12-28",
+  "registros": 8875,
+  "designaciones": "Letras de Bayer y numeros de Flamsteed: d3-celestial, Olaf Frohn (BSD 3-Clause), https://github.com/ofrohn/d3-celestial",
+  "nota": "Incluye HIP 17664 (V 6.8), una de las Pleyades, por el trazo mexica del Tianquiztli"
+ },
+ "constelaciones.json": {
+  "que": "88 constelaciones de la IAU y los trazos que unen sus estrellas (numeros Hipparcos)",
+  "fuente": "Cartas de la IAU con Sky & Telescope (trazos de Alan MacRobert), digitalizadas por el equipo de Stellarium, cultura modern_iau",
+  "licencia": "CC BY-SA 4.0 (Stellarium); cartas IAU/S&T CC BY 4.0",
+  "url": "https://github.com/Stellarium/stellarium/tree/master/skycultures/modern_iau",
+  "descargado": "2026-12-27",
+  "registros": 88,
+  "nota": "La IAU define constelaciones y fronteras; los trazos no son oficiales. Nombres en espanol: traduccion habitual"
+ },
+ "fronteras.json": {
+  "que": "Fronteras oficiales de las constelaciones (Delporte 1930), convertidas de B1875 a ICRS",
+  "fuente": "IAU; digitalizacion de P. Barbier incluida en Stellarium modern_iau",
+  "url": "https://pbarbier.com/constellations/edges_18.txt",
+  "descargado": "2026-12-27",
+  "registros": 781
+ },
+ "nombres.json": {
+  "que": "Nombres propios de estrellas adoptados por la IAU, por numero Hipparcos",
+  "fuente": "IAU Catalog of Star Names, WGSN, version del 4 de abril de 2022",
+  "licencia": "CC BY 4.0",
+  "url": "https://www.pas.rochester.edu/~emamajek/WGSN/IAU-CSN.txt",
+  "descargado": "2026-12-27",
+  "registros": 318
+ },
+ "vialactea.json": {
+  "que": "Brillo relativo de la Via Lactea: estrellas por grado cuadrado en celdas galacticas de 2 grados",
+  "fuente": "Conteo propio de los 2.5 millones de estrellas del catalogo Tycho-2 (Hog y otros, 2000), pedido a NASA HEASARC. Aqui no va el catalogo, solo cuantas hay en cada zona",
+  "url": "https://heasarc.gsfc.nasa.gov/w3browse/all/tycho2.html",
+  "descargado": "2026-12-27",
+  "registros": 2539913
+ },
+ "ciudades.csv": {
+  "que": "Coordenadas, zona horaria y poblacion de ciudades y pueblos",
+  "fuente": "GeoNames (paquete geonamescache); 6 ciudades mexicanas con las coordenadas del Catalogo Unico del INEGI",
+  "licencia": "CC BY 4.0",
+  "url": "https://www.geonames.org/",
+  "descargado": "paquete geonamescache 3.0.2",
+  "registros": 31414,
+  "nota": "GeoNames e INEGI difieren entre 0.1 y 3.6 km en las 6 ciudades cotejadas, menos de 0.04 grados en el cielo"
+ },
+ "estrellas-tenues.csv": {
+  "que": "Estrellas mas tenues de lo que alcanza el ojo, 6.5 < V <= 8",
+  "fuente": "ESA 1997, The Hipparcos and Tycho Catalogues (ESA SP-1200), copia de NASA HEASARC: tabla hipparcos",
+  "licencia": "CC BY-NC 3.0 IGO. Credit: ESA",
+  "url": "https://www.cosmos.esa.int/web/hipparcos/catalogues",
+  "descargado": "2026-12-28",
+  "registros": 32536
+ },
+ "messier.csv": {
+  "que": "109 objetos del catalogo Messier",
+  "fuente": "NASA HEASARC: tabla messier",
+  "url": "https://heasarc.gsfc.nasa.gov/w3browse/all/messier.html",
+  "descargado": "2026-12-27",
+  "registros": 109,
+  "nota": "M102 no aparece en la tabla de la NASA: suele considerarse una repeticion de M101. Los nombres en espanol son los de uso comun"
+ },
+ "cielo-mexica.json": {
+  "que": "Figuras del cielo mexica (numeros Hipparcos)",
+  "fuente": "Enrique Gómez Candelario y el equipo de Stellarium, a partir de los Primeros Memoriales y el Códice Florentino de Sahagún. Tomado de Stellarium",
+  "licencia": "GNU GPL v2.0",
+  "url": "https://github.com/Stellarium/stellarium/tree/master/skycultures/aztec",
+  "descargado": "2026-12-27",
+  "registros": 5,
+  "nota": "Son interpretaciones academicas y siguen en discusion. Traduccion propia de los nombres"
+ },
+ "cielo-maya.json": {
+  "que": "Figuras del cielo maya (numeros Hipparcos)",
+  "fuente": "Eduardo Rodas-Quito y Javier Mejuto, Universidad Nacional Autónoma de Honduras, a partir del Códice de París y los murales de Bonampak. Tomado de Stellarium",
+  "licencia": "CC BY-NC-SA 4.0",
+  "url": "https://github.com/Stellarium/stellarium/tree/master/skycultures/maya",
+  "descargado": "2026-12-27",
+  "registros": 14,
+  "nota": "Son interpretaciones academicas y siguen en discusion. Traduccion propia de los nombres"
+ }
+}

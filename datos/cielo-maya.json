@@ -1,0 +1,274 @@
+{
+ "id": "maya",
+ "nombre": "Maya",
+ "licencia": "CC BY-NC-SA 4.0",
+ "autores": "Eduardo Rodas-Quito y Javier Mejuto, Universidad Nacional Autónoma de Honduras, a partir del Códice de París y los murales de Bonampak",
+ "fuente": "https://github.com/Stellarium/stellarium/tree/master/skycultures/maya",
+ "constelaciones": [
+  {
+   "id": "001",
+   "la": "Way Paat Ahiin",
+   "es": "Caimán de la espalda hueca",
+   "en": "Hole-backed Caiman",
+   "l": [
+    [
+     6686,
+     4427,
+     3179,
+     746,
+     102098,
+     100453,
+     99824
+    ],
+    [
+     100453,
+     91262
+    ]
+   ]
+  },
+  {
+   "id": "002",
+   "la": "Aak",
+   "es": "Tortuga",
+   "en": "Turtle",
+   "l": [
+    [
+     26727,
+     25930
+    ]
+   ]
+  },
+  {
+   "id": "003",
+   "la": "Oxib' Xk'ub'",
+   "es": "Tres piedras del fogón",
+   "en": "Primordial Fire",
+   "l": [
+    [
+     27366,
+     24436,
+     26727
+    ],
+    [
+     27366,
+     26727
+    ]
+   ]
+  },
+  {
+   "id": "004",
+   "la": "Kitamob",
+   "es": "Pecaríes",
+   "en": "Peccaries",
+   "l": [
+    [
+     37826,
+     36850,
+     38016
+    ]
+   ]
+  },
+  {
+   "id": "005",
+   "la": "Xoc",
+   "es": "Tiburón",
+   "en": "Shark",
+   "l": [
+    [
+     68895,
+     68933,
+     76470
+    ],
+    [
+     68933,
+     65109,
+     68002,
+     71352,
+     73273,
+     71860
+    ]
+   ]
+  },
+  {
+   "id": "006",
+   "la": "Siina'an",
+   "es": "Alacrán",
+   "en": "Scorpion",
+   "l": [
+    [
+     80763,
+     78104,
+     80911,
+     82729
+    ],
+    [
+     80911,
+     76939
+    ]
+   ]
+  },
+  {
+   "id": "007",
+   "la": "Kaan",
+   "es": "Serpiente",
+   "en": "Snake",
+   "l": [
+    [
+     92855,
+     93506,
+     90185,
+     88635
+    ],
+    [
+     90185,
+     89642,
+     86228,
+     90422,
+     93174,
+     93825,
+     94160,
+     93542
+    ]
+   ]
+  },
+  {
+   "id": "008",
+   "la": "Dioses remeros",
+   "es": "Dioses remeros",
+   "en": "Paddler Gods",
+   "l": [
+    [
+     60718,
+     32349
+    ]
+   ]
+  },
+  {
+   "id": "009",
+   "la": "Zool",
+   "es": "Murciélago",
+   "en": "Bat",
+   "l": [
+    [
+     5364,
+     3419,
+     1562
+    ],
+    [
+     4577,
+     5364
+    ],
+    [
+     1562,
+     1708,
+     4577
+    ]
+   ]
+  },
+  {
+   "id": "010",
+   "la": "Kulte'",
+   "es": "Búho",
+   "en": "Owl",
+   "l": [
+    [
+     18907,
+     19860
+    ],
+    [
+     21421,
+     20205,
+     20889
+    ],
+    [
+     20205,
+     18724
+    ],
+    [
+     20205,
+     19860
+    ],
+    [
+     21589,
+     20205
+    ],
+    [
+     21589,
+     22449
+    ],
+    [
+     18724,
+     17771,
+     17563
+    ]
+   ]
+  },
+  {
+   "id": "011",
+   "la": "Ch'oom",
+   "es": "Zopilote",
+   "en": "Vulture",
+   "l": [
+    [
+     12832,
+     12828,
+     11249
+    ],
+    [
+     12828,
+     11484
+    ],
+    [
+     12828,
+     14135
+    ],
+    [
+     11484,
+     12706
+    ]
+   ]
+  },
+  {
+   "id": "012",
+   "la": "Kimi",
+   "es": "Muerte",
+   "en": "Death",
+   "l": [
+    [
+     50851,
+     46771,
+     47431,
+     50851
+    ]
+   ]
+  },
+  {
+   "id": "013",
+   "la": "B'alaam",
+   "es": "Jaguar",
+   "en": "Jaguar",
+   "l": [
+    [
+     107380,
+     98353,
+     98761,
+     107380
+    ]
+   ]
+  },
+  {
+   "id": "014",
+   "la": "Uo",
+   "es": "Sapo",
+   "en": "Toad",
+   "l": [
+    [
+     64962,
+     60965,
+     59316,
+     64962
+    ]
+   ]
+  }
+ ]
+}

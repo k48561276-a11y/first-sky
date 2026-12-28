@@ -1,0 +1,49 @@
+/* Los textos: el editor completo está en inglés y el cartel tiene todas sus palabras en los seis idiomas. */
+const { test } = require('node:test'),
+  assert = require('node:assert/strict');
+const { json, lee, D, Idioma, Letras } = require('./motor.js');
+
+const EN = json('textos-en.json');
+// se escriben igual en los dos idiomas: tipografías, medidas, ejemplos de formato y algunas palabras
+const IGUALES = [...Object.keys(Letras.LETRAS), ...'Talavera Mango Jade Mexica Maya Natural Material JPG PNG'.split(' ')],
+  esMedida = t => /^[\d ×]+cm$|^[AB]\d$|^[\d°'" .]+N$|^[XVIM ·]+$/.test(t);
+
+test('todos los textos del editor tienen su versión en inglés', () => {
+  const usados = new Set();
+  // paneles.js arma los controles en el navegador; aquí se le presta lo mínimo para que diga qué textos usa
+  globalThis.self = globalThis;
+  globalThis.document = { documentElement: { lang: 'es' } };
+  for (const f of ['trazos', 'letras', 'idioma', 'cartel', 'disenos', 'carta', 'pared', 'paneles']) {
+    const m = require(`../${f}.js`);
+    if (f !== 'paneles') globalThis[f[0].toUpperCase() + f.slice(1)] = m;
+  }
+  globalThis.Paneles(t => (usados.add(t), t), { constelaciones: D.constelaciones });
+  globalThis.Paneles.TABS.forEach(t => usados.add(t[1]));
+  for (const [, t] of String(lee('editor.js')).matchAll(/\bT\(\s*'((?:[^'\\]|\\.)*)'/g)) usados.add(t.replace(/\\'/g, "'"));
+  const faltan = [...usados].filter(t => /[a-z]/i.test(t) && !(t in EN) && !IGUALES.includes(t) && !esMedida(t));
+  assert.ok(usados.size > 350);
+  assert.deepEqual(faltan, []);
+});
+
+test('las traducciones conservan los huecos {0}, {1} donde van los datos', () => {
+  const huecos = t => (t.match(/\{\d\}/g) || []).sort().join('');
+  for (const [es, en] of Object.entries(EN)) assert.equal(huecos(en), huecos(es), es);
+});
+
+test('el cartel tiene las mismas palabras en los seis idiomas', () => {
+  const cuantas = i =>
+    Object.fromEntries(Object.entries(Idioma.voz(i)).map(([k, v]) => [k, [].concat(v).filter(Boolean).length]));
+  assert.deepEqual(Idioma.IDIOMAS, ['es', 'en', 'fr', 'pt', 'it', 'de']);
+  for (const i of Idioma.IDIOMAS) assert.deepEqual(cuantas(i), cuantas('es'), i);
+});
+
+test('las fechas, las horas y las coordenadas se escriben como en cada idioma', () => {
+  assert.equal(Idioma.fecha('2004-04-25', 'larga', 'es'), '25 de abril de 2004');
+  assert.equal(Idioma.fecha('2004-04-25', 'larga', 'en'), 'April 25, 2004');
+  assert.equal(Idioma.fecha('2004-04-25', 'diagonal', 'en'), '04/25/2004');
+  assert.equal(Idioma.fecha('2004-04-25', 'romana', 'es'), 'XXV · IV · MMIV');
+  assert.equal(Idioma.hora('21:00', 'auto', 'fr'), '21:00');
+  assert.equal(Idioma.hora('00:05', '12', 'en'), '12:05\u00a0AM');
+  assert.deepEqual(Idioma.coord(19.4326, -99.1332, 'decimal', 'es'), ['19.4326°\u00a0N', '99.1332°\u00a0O']);
+  assert.equal(Idioma.lista(['Venus', 'Júpiter'], 'es'), 'Venus y Júpiter');
+});

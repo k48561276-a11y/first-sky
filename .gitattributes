@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.woff binary
+*.jpg binary
+*.png binary
+lib/* linguist-vendored
+datos/* linguist-generated

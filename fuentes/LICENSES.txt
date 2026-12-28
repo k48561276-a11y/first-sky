@@ -1,0 +1,5 @@
+Typefaces under the SIL Open Font License 1.1 (https://openfontlicense.org), unchanged, taken from the @fontsource 5 packages:
+Rufina, Young Serif, Italiana, Spectral, Familjen Grotesk, Jost, La Belle Aurore, Sacramento, Gloock, Marcellus,
+Poiret One, League Gothic, Pinyon Script and Spline Sans Mono. Each one belongs to its authors.
+
+The full text of each license, with its authors, is in the licenses folder.

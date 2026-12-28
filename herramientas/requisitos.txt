@@ -1,0 +1,7 @@
+astropy
+geonamescache==3.0.2
+numpy
+scipy
+skyfield
+skyfield-data
+tzdata

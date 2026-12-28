@@ -1,0 +1,110 @@
+m,otro,ra,dec,v,tipo,nombre
+1,NGC 1952,83.6248,22.0167,8.4,nebulosa,Nebulosa del Cangrejo
+2,NGC 7089,323.3748,-0.8167,6.5,globular,
+3,NGC 5272,205.5499,28.3834,6.4,globular,
+4,NGC 6121,245.8998,-26.5333,5.9,globular,
+5,NGC 5904,229.6498,2.0834,5.8,globular,
+6,NGC 6405,265.0248,-32.2167,4.2,abierto,Cúmulo de la Mariposa
+7,NGC 6475,268.4748,-34.8167,3.3,abierto,Cúmulo de Ptolomeo
+8,NGC 6523,270.9498,-24.3833,5.8,nebulosa,Nebulosa de la Laguna
+9,NGC 6333,259.7998,-18.5167,7.9,globular,
+10,NGC 6254,254.2748,-4.1,6.6,globular,
+11,NGC 6705,282.7748,-6.2667,5.8,abierto,Cúmulo del Pato Salvaje
+12,NGC 6218,251.7998,-1.95,6.6,globular,
+13,NGC 6205,250.4249,36.4667,5.9,globular,Cúmulo de Hércules
+14,NGC 6402,264.3998,-3.25,7.6,globular,
+15,NGC 7078,322.4999,12.1666,6.4,globular,
+16,NGC 6611,274.6998,-13.7833,6.0,abierto,Nebulosa del Águila
+17,NGC 6618,275.1998,-16.1833,7.0,nebulosa,Nebulosa Omega
+18,NGC 6613,274.9748,-17.1333,6.9,abierto,
+19,NGC 6273,255.6498,-26.2667,7.2,globular,
+20,NGC 6514,270.6498,-23.0333,8.5,nebulosa,Nebulosa Trífida
+21,NGC 6531,271.1498,-22.5,5.9,abierto,
+22,NGC 6656,279.0998,-23.9,5.1,globular,
+23,NGC 6494,269.1998,-19.0167,5.5,abierto,
+24,,274.2248,-18.4833,4.5,otro,
+25,IC4725,277.8998,-19.25,4.6,abierto,
+26,NGC 6694,281.2998,-9.4,8.0,abierto,
+27,NGC 6853,299.8999,22.7166,8.1,planetaria,Nebulosa de la Haltera
+28,NGC 6626,276.1248,-24.8667,6.9,globular,
+29,NGC 6913,305.9749,38.5333,6.6,abierto,
+30,NGC 7099,325.0998,-23.1834,7.5,globular,
+31,NGC 224,10.6748,41.2666,3.4,galaxia,Galaxia de Andrómeda
+32,NGC 221,10.6748,40.8666,8.2,galaxia,
+33,NGC 598,23.4748,30.6499,5.7,galaxia,Galaxia del Triángulo
+34,NGC 1039,40.4998,42.7833,5.2,abierto,
+35,NGC 2168,92.2248,24.3333,5.1,abierto,
+36,NGC 1960,84.0248,34.1333,6.0,abierto,
+37,NGC 2099,88.0998,32.55,5.6,abierto,
+38,NGC 1912,82.1748,35.8333,6.4,abierto,
+39,NGC 7092,323.0499,48.4333,4.6,abierto,
+40,,185.5999,58.0834,8.0,otro,
+41,NGC 2287,101.7499,-20.7333,4.5,abierto,
+42,NGC 1976,83.8498,-5.45,4.0,nebulosa,Nebulosa de Orión
+43,NGC 1982,83.8998,-5.2667,9.0,nebulosa,
+44,NGC 2632,130.0248,19.9834,3.1,abierto,El Pesebre
+45,,56.7498,24.1166,1.2,abierto,Las Pléyades
+46,NGC 2437,115.4499,-14.8166,6.1,abierto,
+47,NGC 2422,114.1499,-14.5,4.4,abierto,
+48,NGC 2548,123.4498,-5.8,5.8,abierto,
+49,NGC 4472,187.4498,8.0001,8.4,galaxia,
+50,NGC 2323,105.7999,-8.3333,5.9,abierto,
+51,NGC 5194-5,202.4749,47.2001,8.1,galaxia,Galaxia del Remolino
+52,NGC 7654,351.0499,61.5833,6.9,abierto,
+53,NGC 5024,198.2248,18.1667,7.7,globular,
+54,NGC 6715,283.7748,-30.4833,7.7,globular,
+55,NGC 6809,294.9998,-30.9667,7.0,globular,
+56,NGC 6779,289.1499,30.1833,8.2,globular,
+57,NGC 6720,283.3999,33.0333,9.0,planetaria,Nebulosa del Anillo
+58,NGC 4579,189.4248,11.8167,9.8,galaxia,
+59,NGC 4621,190.4998,11.6501,9.8,galaxia,
+60,NGC 4649,190.9248,11.5501,8.8,galaxia,
+61,NGC 4303,185.4748,4.4667,9.7,galaxia,
+62,NGC 6266,255.2998,-30.1166,6.6,globular,
+63,NGC 5055,198.9499,42.0334,8.6,galaxia,Galaxia del Girasol
+64,NGC 4826,194.1748,21.6834,8.5,galaxia,Galaxia del Ojo Negro
+65,NGC 3623,169.7248,13.0834,9.3,galaxia,
+66,NGC 3627,170.0498,12.9834,9.0,galaxia,
+67,NGC 2682,132.5998,11.8167,6.9,abierto,
+68,NGC 4590,189.8748,-26.7499,8.2,globular,
+69,NGC 6637,277.8498,-32.35,7.7,globular,
+70,NGC 6681,280.7998,-32.3,8.1,globular,
+71,NGC 6838,298.4499,18.7833,8.3,globular,
+72,NGC 6981,313.3748,-12.5334,9.4,globular,
+73,NGC 6994,314.7248,-12.6334,,otro,
+74,NGC 628,24.1748,15.7833,9.2,galaxia,
+75,NGC 6864,301.5248,-21.9167,8.6,globular,
+76,NGC 650-1,25.5998,51.5666,11.5,planetaria,
+77,NGC 1068,40.6748,-0.0167,8.8,galaxia,
+78,NGC 2068,86.6748,0.05,8.0,nebulosa,
+79,NGC 1904,81.1249,-24.55,8.0,globular,
+80,NGC 6093,244.2498,-22.9833,7.2,globular,
+81,NGC 3031,148.8998,69.0667,6.8,galaxia,Galaxia de Bode
+82,NGC 3034,148.9497,69.6834,8.4,galaxia,Galaxia del Cigarro
+83,NGC 5236,204.2498,-29.8666,7.6,galaxia,
+84,NGC 4374,186.2748,12.8834,9.3,galaxia,
+85,NGC 4382,186.3498,18.1834,9.2,galaxia,
+86,NGC 4406,186.5498,12.9501,9.2,galaxia,
+87,NGC 4486,187.6998,12.4001,8.6,galaxia,
+88,NGC 4501,187.9998,14.4167,9.5,galaxia,
+89,NGC 4552,188.9248,12.5501,9.8,galaxia,
+90,NGC 4569,189.1998,13.1667,9.5,galaxia,
+91,NGC 4548,188.8498,14.5001,10.2,galaxia,
+92,NGC 6341,259.2749,43.1333,6.5,globular,
+93,NGC 2447,116.1499,-23.8666,6.2,abierto,
+94,NGC 4736,192.7249,41.1167,8.1,galaxia,
+95,NGC 3351,160.9998,11.7001,9.7,galaxia,
+96,NGC 3368,161.6998,11.8167,9.2,galaxia,
+97,NGC 3587,168.6998,55.0167,11.2,planetaria,Nebulosa del Búho
+98,NGC 4192,183.4498,14.9001,10.1,galaxia,
+99,NGC 4254,184.6998,14.4167,9.8,galaxia,
+100,NGC 4321,185.7248,15.8167,9.4,galaxia,
+101,NGC 5457,210.7999,54.3501,7.7,galaxia,Galaxia del Molinete
+103,NGC 581,23.2998,60.6999,7.4,abierto,
+104,NGC 4594,189.9998,-11.6166,8.3,galaxia,Galaxia del Sombrero
+105,NGC 3379,161.9498,12.5834,9.3,galaxia,
+106,NGC 4258,184.7498,47.3001,8.3,galaxia,
+107,NGC 6171,248.1248,-13.05,8.1,globular,
+108,NGC 3556,167.8748,55.6667,10.0,galaxia,
+109,NGC 3992,179.3998,53.3834,9.8,galaxia,
+110,NGC 205,10.0998,41.6833,8.0,galaxia,
