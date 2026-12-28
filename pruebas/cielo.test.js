@@ -7,7 +7,11 @@ const { json, D, Cielo } = require('./motor.js');
 const { hip, momentos } = json('pruebas/referencias.json'),
   E = D.estrellas,
   G = Math.PI / 180;
-const calculados = momentos.map(m => {
+// La base de IANA corrigió los horarios viejos de Baja California, los últimos en la versión 2025c.
+// Un Node con datos anteriores no puede acertar ahí, así que esos momentos se saltan.
+const zonasAlDia = process.versions.tz >= '2025c',
+  sirve = m => zonasAlDia || m.ciudad !== 'Tijuana' || m.fecha >= '1976';
+const calculados = momentos.filter(sirve).map(m => {
   const { utc } = Cielo.aUTC(m.fecha, m.hora, m.zona);
   return { m, utc, S: Cielo.calcular(E, utc, m.lat, m.lon) };
 });
