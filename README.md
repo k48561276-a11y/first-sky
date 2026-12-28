@@ -65,7 +65,7 @@ Good to know:
 - The IAU defines the constellations and their boundaries, but it recognizes no official lines. These are the ones in its charts, made with Sky & Telescope.
 - The Mexica and Maya figures are scholarly interpretations and are still debated.
 - Before 1970, clock changes in some places are poorly documented.
-- In the Data sheet design, a square social post that has a photo, an image, a song and long texts all at once ends up with the signature on top of the Moon and the QR code.
+- In the Data sheet design, a square social post that has a photo, an image, a song and long texts all at once ends up with the signature on top of the Moon and the QR code. [Help fix it](https://github.com/enso12/first-sky/issues/1).
 
 ## Where the data comes from
 
@@ -109,4 +109,4 @@ Anyone can help, with or without code, in English or Spanish.
 
 ## License
 
-The code is under the [MIT license](LICENSE). The data is not: ESA's star catalog and the Maya figures are for non-commercial use only, and the Mexica figures use the GPL 2.0. You can make posters for yourself or as gifts. If you want to sell them, read [CREDITS.md](CREDITS.md) first.
+The code is under the [MIT license](LICENSE). The data is not: ESA's star catalog and the Maya figures are for non-commercial use only, and the Mexica figures use the GPL 2.0. You can make posters for yourself or as gifts. If you want to sell them, read [CREDITS.md](CREDITS.md) first. We are [looking for star data](https://github.com/enso12/first-sky/issues/5) that would allow it.

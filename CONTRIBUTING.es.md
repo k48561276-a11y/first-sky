@@ -47,7 +47,7 @@ Agrega un renglón a `PALETAS`, en `disenos.js`, con cinco colores: papel, cielo
 
 En `idioma.js`, agrega tu idioma a `V`, `LUZ` y `CRED`, a partir del bloque en español de cada uno. El nombre del idioma también va en `textos-en.json`. `npm test` te avisa si falta alguna palabra.
 
-Por ahora, las tipografías solo tienen las letras de Europa occidental. El catalán, el neerlandés o el sueco funcionan; el polaco, el checo o el turco necesitan primero más letras.
+Por ahora, las tipografías solo tienen las letras de Europa occidental. El catalán, el neerlandés o el sueco funcionan; el polaco, el checo o el turco necesitan primero [más letras](https://github.com/enso12/first-sky/issues/4).
 
 ### Corregir una traducción
 

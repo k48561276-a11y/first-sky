@@ -47,7 +47,7 @@ Add a line to `PALETAS`, in `disenos.js`, with five colors: paper, sky, stars, i
 
 In `idioma.js`, add your language to `V`, `LUZ` and `CRED`, copying the English block of each one. The name of the language also goes in `textos-en.json`. `npm test` tells you if a word is missing.
 
-The typefaces cover Western European letters for now. Catalan, Dutch or Swedish work, but Polish, Czech or Turkish need more letters first.
+The typefaces cover Western European letters for now. Catalan, Dutch or Swedish work, but Polish, Czech or Turkish need [more letters](https://github.com/enso12/first-sky/issues/4) first.
 
 ### Fix a translation
 
